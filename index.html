@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -7,57 +8,75 @@
 
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
-    <header>
+    <header class="site-header">
       <h1>Financial Control</h1>
     </header>
+
     <main>
-      <div class="expenseControl">
-        <section class="inputValue">
+      <div class="expense-control">
+
+        <section class="expense-form">
           <input
             type="number"
-            id="value"
-            placeholder="Type the value of the expense"
+            id="expense-amount"
+            class="expense-input"
+            placeholder="Enter expense amount"
           />
-          <select name="categoria" id="category">
-            <option value="Alimentação">Food</option>
-            <option value="Transporte">Transport</option>
-            <option value="Leisure">Leisure</option>
-            <option value="Outros">Others</option>
+
+          <select name="category" id="expense-category" class="category-select">
+            <option value="food">Food</option>
+            <option value="transport">Transport</option>
+            <option value="leisure">Leisure</option>
+            <option value="others">Others</option>
           </select>
-          <button>Add</button>
+
+          <button type="button" id="add-expense-button">
+            Add Expense
+          </button>
         </section>
-        <table>
+
+        <table class="expense-table">
           <thead>
             <tr>
-            <th>Category</th>
-            <th>Value</th>
+              <th>Category</th>
+              <th>Value</th>
             </tr>
           </thead>
 
           <tbody>
             <tr>
               <td>Food</td>
-              <td class="foodValue">$0,00</td>
+              <td id="food">$0.00</td>
             </tr>
+
             <tr>
               <td>Transport</td>
-              <td class="transportValue">$0,00</td>
+              <td id="transport">$0.00</td>
             </tr>
+
             <tr>
               <td>Leisure</td>
-              <td class="leisureValue">$0,00</td>
+              <td id="leisure">$0.00</td>
             </tr>
+
             <tr>
               <td>Others</td>
-              <td class="othersValue">$0,00</td>
+              <td id="others">$0.00</td>
+            </tr>
+
+            <tr>
+              <td>Total</td>
+              <td id="total">$0.00</td>
             </tr>
           </tbody>
         </table>
+
       </div>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <p>@2026 ohTracks</p>
     </footer>
 

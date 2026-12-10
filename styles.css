@@ -46,7 +46,7 @@ main {
   padding: 24px 16px;
 }
 
-.expenseControl {
+.expense-control {
   width: 100%;
   max-width: 420px;
   display: flex;
@@ -59,15 +59,15 @@ main {
   box-shadow: 0 8px 24px rgb(0 0 0 / 8%);
 }
 
-.inputValue {
+.expense-amount {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
-.inputValue input,
-.inputValue select,
-.inputValue button {
+.expense-form input,
+.expense-form select,
+.expense-form button {
   width: 100%;
   height: 42px;
   padding: 0 12px;
@@ -76,13 +76,13 @@ main {
   border-radius: var(--radius);
 }
 
-.inputValue input,
-.inputValue select {
+.expense-form input,
+.expense-form select {
   background-color: var(--surface);
   color: var(--text);
 }
 
-.inputValue button {
+.expense-form button {
   background-color: var(--green);
   border-color: var(--green);
   color: white;
@@ -91,11 +91,11 @@ main {
   transition: background-color 0.2s;
 }
 
-.inputValue button:hover {
+.expense-form button:hover {
   background-color: var(--green-dark);
 }
 
-.inputValue :focus-visible {
+.expense-form :focus-visible {
   outline: 3px solid rgb(46 125 50 / 40%);
   outline-offset: 1px;
 }
